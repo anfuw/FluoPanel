@@ -234,3 +234,5 @@ To include several saved subgroups, first create a named union or intersection i
 - `bokeh_environment.yml`: shared dependencies for the current FluoJo and FluoPanel workflows; keep identical in both repositories.
 - `legacy_versions/`: earlier implementations retained for reference.
 - `quantification/` and `misc/`: additional analysis scripts outside this workflow.
+
+This project was developed with AI-assisted coding, with AI tools supporting code development and documentation.

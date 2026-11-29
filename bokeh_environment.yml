@@ -1,0 +1,22 @@
+# Shared environment for the current FluoJo and FluoPanel workflows.
+# Keep this file identical in both repositories; create the environment once.
+# Core versions match the locally checked Python 3.11 environment.
+# Conda resolves platform-specific libraries; this is not a full lockfile.
+name: bokeh
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - panel=1.8.10
+  - bokeh=3.9.0
+  - scikit-image=0.26.0
+  # FluoJo intensity correction and 3D centroid plots.
+  - scikit-learn=1.8.0
+  - plotly=6.6.0
+  # FluoPanel image reading and FluoJo TIFF masks, including compressed TIFFs.
+  - pillow=12.2.0
+  - tifffile=2026.3.3
+  - imagecodecs=2026.3.6

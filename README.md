@@ -235,4 +235,6 @@ To include several saved subgroups, first create a named union or intersection i
 - `legacy_versions/`: earlier implementations retained for reference.
 - `quantification/` and `misc/`: additional analysis scripts outside this workflow.
 
+## Note
+
 This project was developed with AI-assisted coding, with AI tools supporting code development and documentation.

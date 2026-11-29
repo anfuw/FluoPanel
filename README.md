@@ -2,6 +2,11 @@
 
 FluoPanel is an interactive tool for exploring multichannel fluorescence measurements from segmented microscopy images. It links intensity-based cell selection to per-plane nucleus masks and displays the original immunostaining image alongside the masks, so you can inspect which nuclei belong to a selected population.
 
+
+<img width="925" height="819" alt="Screenshot 2026-11-29 at 01 36 55" src="https://github.com/user-attachments/assets/4119a57a-53fa-4251-9f5f-7dfc5c7bfa35" />
+
+
+
 The current workflow uses these two scripts, in order:
 
 1. [`main/1_stardist2D_prepare_cleanup_csvs.py`](main/1_stardist2D_prepare_cleanup_csvs.py): filter small nuclei, calculate DAPI-based depth correction factors, reconstruct nucleus centroids, and prepare cleaned measurement tables.
